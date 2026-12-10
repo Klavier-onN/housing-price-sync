@@ -1,0 +1,3 @@
+month,band_tenths,band_name,cities,new_up,new_down,new_flat,resale_up,resale_down,resale_flat,both_up,both_down,opposite,has_flat
+2025-12,0,严格：仅100.0持平,70,6,58,6,0,70,0,0,58,6,6
+2025-12,1,宽松：99.9至100.1持平,70,2,57,11,0,70,0,0,57,2,11
